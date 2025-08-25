@@ -1,3 +1,12 @@
+# Global ignores for hidden files and folders starting with a dot
+# Ignore all dotfiles and dot-directories everywhere
+.*
+
+# Allowlist essential Git/config directories/files
+!.gitignore
+!.gitattributes
+!.github/
+
 # Python-related files
 __pycache__/
 *.py[cod]
